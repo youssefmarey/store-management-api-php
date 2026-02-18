@@ -1,0 +1,341 @@
+{
+  "info": {
+    "_postman_id": "bacd6cab-4cad-48e6-b46e-2fc4bc36c2e3",
+    "name": "Store Management",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "46890560"
+  },
+  "item": [
+    {
+      "name": "Products",
+      "item": [
+        {
+          "name": "Store Product",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{base_url}}/insert.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "insert.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Products",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "iphone 17",
+                  "type": "text",
+                  "uuid": "582067a7-a11e-413a-a607-2cdd7dfd0cd8"
+                },
+                {
+                  "key": "image",
+                  "type": "file",
+                  "uuid": "20827191-f49a-43e1-8e83-af90988d818e",
+                  "src": "/C:/Users/youss/Downloads/iphone.jpeg"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{base_url}}/selectall.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "selectall.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Show product",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "iphone 17",
+                  "type": "text",
+                  "uuid": "582067a7-a11e-413a-a607-2cdd7dfd0cd8"
+                },
+                {
+                  "key": "image",
+                  "type": "file",
+                  "uuid": "20827191-f49a-43e1-8e83-af90988d818e",
+                  "src": "/C:/Users/youss/Downloads/iphone.jpeg"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{base_url}}/select.php?id=1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "select.php"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "1",
+                  "type": "text"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete product",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "iphone 17",
+                  "type": "text",
+                  "uuid": "582067a7-a11e-413a-a607-2cdd7dfd0cd8"
+                },
+                {
+                  "key": "image",
+                  "type": "file",
+                  "uuid": "20827191-f49a-43e1-8e83-af90988d818e",
+                  "src": "/C:/Users/youss/Downloads/iphone.jpeg"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{base_url}}/delete.php?id=1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "delete.php"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "1",
+                  "type": "text"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update product",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "ali",
+                  "type": "text",
+                  "uuid": "582067a7-a11e-413a-a607-2cdd7dfd0cd8"
+                },
+                {
+                  "key": "image",
+                  "type": "file",
+                  "uuid": "3e29eb3b-6ae3-49fc-a6d3-bf0de035b31e",
+                  "src": "/C:/Users/youss/Downloads/images (1).jpeg"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{base_url}}/update.php?id=2",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "update.php"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "2"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Suppliers",
+      "item": [
+        {
+          "name": "Get Suppliers",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/selectall.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "selectall.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Show Suppliers",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/select.php?id=1",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "select.php"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "1",
+                  "type": "text"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Suppliers",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "youssef",
+                  "type": "text",
+                  "uuid": "07c4e3a5-a0f0-4785-8729-9525ca40e507"
+                },
+                {
+                  "key": "id",
+                  "value": "1\n",
+                  "type": "text",
+                  "uuid": "a02e3b8e-309a-4cc2-9b5b-65559ae8d3eb",
+                  "disabled": true
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{base_url}}/update.php?id=2",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "update.php"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "2",
+                  "type": "text"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Store Suppliers",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "mohamed",
+                  "type": "text",
+                  "uuid": "582067a7-a11e-413a-a607-2cdd7dfd0cd8"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{base_url}}/insert.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "insert.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Suppliers",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{base_url}}/delete.php?id=2",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "delete.php"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "2"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
